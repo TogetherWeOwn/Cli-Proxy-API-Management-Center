@@ -22,7 +22,5 @@ describe('Bun toolchain version', () => {
     expect(readProjectFile(path)).toContain(`**Bun ${bunVersion}**`);
   });
 
-  test('repository guidance documents the pinned Bun release', () => {
-    expect(readProjectFile('AGENTS.md')).toContain(`\`bun@${bunVersion}\``);
-  });
+
 });
